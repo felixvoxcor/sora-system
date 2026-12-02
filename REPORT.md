@@ -1,11 +1,11 @@
 # Reporte NBA CLV Lab (protocolo v1.2)
 
-Partidos con snapshot + cierre + resultado: ventana D **268** · ventana E (24 h) **272**
+Partidos con snapshot + cierre + resultado: ventana D **269** · ventana E (24 h) **273**
 
 ## Cobertura de las ventanas (control de sesgo de seleccion)
 
-- Ventana D (1-2 h antes): observados 309 · capturados **268 (87%)** · sin cuotas 10 · perdidos por el cron 17 · respaldo DX 14
-- Ventana E (~24 h antes): observados 309 · capturados **272 (88%)** · sin cuotas 30 · perdidos por el cron 0
+- Ventana D (1-2 h antes): observados 310 · capturados **269 (87%)** · sin cuotas 10 · perdidos por el cron 17 · respaldo DX 14
+- Ventana E (~24 h antes): observados 310 · capturados **273 (88%)** · sin cuotas 30 · perdidos por el cron 0
 - Minimo exigido: 80% en cada ventana usada.
 
 ## CLV por brazo (puntos; positivo = la linea se movio hacia nuestro lado)
@@ -15,7 +15,7 @@ Partidos con snapshot + cierre + resultado: ventana D **268** · ventana E (24 h
 | A (A@D) | 1 | 196 | +0.031 | [-0.123, +0.184] | 0.39 | 0.347 | -8.59% |
 | A (A@D) | 2 | 143 | +0.035 | [-0.156, +0.226] | 0.36 | 0.359 | -6.79% |
 | A (A@D) | 3 | 90 | -0.089 | [-0.292, +0.114] | -0.87 | 0.807 | -11.38% |
-| B (B@D) | 1 | 203 | -0.025 | [-0.179, +0.130] | -0.31 | 0.623 | -6.21% |
+| B (B@D) | 1 | 204 | -0.025 | [-0.178, +0.129] | -0.31 | 0.623 | -5.75% |
 | B (B@D) | 2 | 142 | -0.014 | [-0.185, +0.157] | -0.16 | 0.565 | -2.16% |
 | B (B@D) | 3 | 94 | -0.074 | [-0.260, +0.111] | -0.80 | 0.786 | -0.92% |
 | C (A@E) | 1 | 203 | +0.192 | [-0.065, +0.449] | 1.47 | 0.071 | -24.76% |
@@ -37,6 +37,6 @@ Decide SOLO el umbral 2 y el CLV; el ROI en papel no decide nada.
 
 ## Datos para el analisis de las 24 horas (exploratorio, no decide nada)
 
-- Puntos de trayectoria de linea: 31284 en 320 partidos · cambios de lesiones registrados: 2193
+- Puntos de trayectoria de linea: 31326 en 322 partidos · cambios de lesiones registrados: 2193
 
 _Esto es papel, no dinero. Ninguna cifra aqui autoriza apostar hasta cumplir FALSIFICATION.md._
