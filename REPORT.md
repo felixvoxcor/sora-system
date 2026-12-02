@@ -1,11 +1,11 @@
 # Reporte NBA CLV Lab (protocolo v1.2)
 
-Partidos con snapshot + cierre + resultado: ventana D **269** · ventana E (24 h) **273**
+Partidos con snapshot + cierre + resultado: ventana D **270** · ventana E (24 h) **274**
 
 ## Cobertura de las ventanas (control de sesgo de seleccion)
 
-- Ventana D (1-2 h antes): observados 310 · capturados **269 (87%)** · sin cuotas 10 · perdidos por el cron 17 · respaldo DX 14
-- Ventana E (~24 h antes): observados 310 · capturados **273 (88%)** · sin cuotas 30 · perdidos por el cron 0
+- Ventana D (1-2 h antes): observados 311 · capturados **270 (87%)** · sin cuotas 10 · perdidos por el cron 17 · respaldo DX 14
+- Ventana E (~24 h antes): observados 311 · capturados **274 (88%)** · sin cuotas 30 · perdidos por el cron 0
 - Minimo exigido: 80% en cada ventana usada.
 
 ## CLV por brazo (puntos; positivo = la linea se movio hacia nuestro lado)
@@ -15,10 +15,10 @@ Partidos con snapshot + cierre + resultado: ventana D **269** · ventana E (24 h
 | A (A@D) | 1 | 196 | +0.031 | [-0.123, +0.184] | 0.39 | 0.347 | -8.59% |
 | A (A@D) | 2 | 143 | +0.035 | [-0.156, +0.226] | 0.36 | 0.359 | -6.79% |
 | A (A@D) | 3 | 90 | -0.089 | [-0.292, +0.114] | -0.87 | 0.807 | -11.38% |
-| B (B@D) | 1 | 204 | -0.025 | [-0.178, +0.129] | -0.31 | 0.623 | -5.75% |
+| B (B@D) | 1 | 205 | -0.015 | [-0.169, +0.139] | -0.19 | 0.574 | -6.21% |
 | B (B@D) | 2 | 142 | -0.014 | [-0.185, +0.157] | -0.16 | 0.565 | -2.16% |
 | B (B@D) | 3 | 94 | -0.074 | [-0.260, +0.111] | -0.80 | 0.786 | -0.92% |
-| C (A@E) | 1 | 203 | +0.192 | [-0.065, +0.449] | 1.47 | 0.071 | -24.76% |
+| C (A@E) | 1 | 204 | +0.186 | [-0.070, +0.442] | 1.43 | 0.077 | -24.19% |
 | C (A@E) | 2 | 136 | +0.199 | [-0.108, +0.505] | 1.28 | 0.101 | -12.94% |
 | C (A@E) | 3 | 90 | +0.144 | [-0.230, +0.519] | 0.77 | 0.223 | -4.61% |
 
@@ -32,11 +32,11 @@ Decide SOLO el umbral 2 y el CLV; el ROI en papel no decide nada.
 
 ## Prueba de liderazgo en la ventana D (exploratoria)
 
-- Movimiento snapshot->cierre ~ (modelo A - linea): pendiente -0.006, t = -0.27
-- Movimiento snapshot->cierre ~ ajuste de lesiones: pendiente -0.008, t = -0.37
+- Movimiento snapshot->cierre ~ (modelo A - linea): pendiente -0.007, t = -0.32
+- Movimiento snapshot->cierre ~ ajuste de lesiones: pendiente -0.006, t = -0.27
 
 ## Datos para el analisis de las 24 horas (exploratorio, no decide nada)
 
-- Puntos de trayectoria de linea: 31326 en 322 partidos · cambios de lesiones registrados: 2193
+- Puntos de trayectoria de linea: 31369 en 322 partidos · cambios de lesiones registrados: 2193
 
 _Esto es papel, no dinero. Ninguna cifra aqui autoriza apostar hasta cumplir FALSIFICATION.md._
