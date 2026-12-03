@@ -1,21 +1,21 @@
 # Reporte NBA CLV Lab (protocolo v1.2)
 
-Partidos con snapshot + cierre + resultado: ventana D **279** · ventana E (24 h) **280**
+Partidos con snapshot + cierre + resultado: ventana D **280** · ventana E (24 h) **281**
 
 ## Cobertura de las ventanas (control de sesgo de seleccion)
 
-- Ventana D (1-2 h antes): observados 320 · capturados **279 (87%)** · sin cuotas 10 · perdidos por el cron 17 · respaldo DX 14
-- Ventana E (~24 h antes): observados 320 · capturados **280 (88%)** · sin cuotas 33 · perdidos por el cron 0
+- Ventana D (1-2 h antes): observados 321 · capturados **280 (87%)** · sin cuotas 10 · perdidos por el cron 17 · respaldo DX 14
+- Ventana E (~24 h antes): observados 321 · capturados **281 (88%)** · sin cuotas 33 · perdidos por el cron 0
 - Minimo exigido: 80% en cada ventana usada.
 
 ## CLV por brazo (puntos; positivo = la linea se movio hacia nuestro lado)
 
 | Brazo | Umbral | n | CLV medio | IC 95% | t | p (1 cola) | ROI papel (informativo) |
 |---|---|---|---|---|---|---|---|
-| A (A@D) | 1 | 201 | +0.020 | [-0.132, +0.172] | 0.26 | 0.398 | -7.09% |
+| A (A@D) | 1 | 202 | +0.020 | [-0.131, +0.171] | 0.26 | 0.398 | -6.59% |
 | A (A@D) | 2 | 146 | +0.021 | [-0.168, +0.209] | 0.22 | 0.415 | -4.79% |
 | A (A@D) | 3 | 93 | -0.108 | [-0.308, +0.093] | -1.07 | 0.856 | -8.09% |
-| B (B@D) | 1 | 212 | -0.024 | [-0.173, +0.126] | -0.31 | 0.622 | -7.55% |
+| B (B@D) | 1 | 213 | -0.023 | [-0.172, +0.125] | -0.31 | 0.622 | -7.08% |
 | B (B@D) | 2 | 147 | -0.020 | [-0.186, +0.145] | -0.24 | 0.596 | -2.96% |
 | B (B@D) | 3 | 97 | -0.072 | [-0.252, +0.108] | -0.80 | 0.786 | -0.16% |
 | C (A@E) | 1 | 209 | +0.211 | [-0.047, +0.468] | 1.61 | 0.054 | -22.38% |
@@ -37,6 +37,6 @@ Decide SOLO el umbral 2 y el CLV; el ROI en papel no decide nada.
 
 ## Datos para el analisis de las 24 horas (exploratorio, no decide nada)
 
-- Puntos de trayectoria de linea: 32503 en 323 partidos · cambios de lesiones registrados: 2250
+- Puntos de trayectoria de linea: 32512 en 325 partidos · cambios de lesiones registrados: 2251
 
 _Esto es papel, no dinero. Ninguna cifra aqui autoriza apostar hasta cumplir FALSIFICATION.md._
