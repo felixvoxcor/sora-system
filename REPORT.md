@@ -1,18 +1,18 @@
 # Reporte NBA CLV Lab (protocolo v1.2)
 
-Partidos con snapshot + cierre + resultado: ventana D **287** · ventana E (24 h) **288**
+Partidos con snapshot + cierre + resultado: ventana D **288** · ventana E (24 h) **289**
 
 ## Cobertura de las ventanas (control de sesgo de seleccion)
 
-- Ventana D (1-2 h antes): observados 328 · capturados **287 (88%)** · sin cuotas 10 · perdidos por el cron 17 · respaldo DX 14
-- Ventana E (~24 h antes): observados 328 · capturados **288 (88%)** · sin cuotas 33 · perdidos por el cron 0
+- Ventana D (1-2 h antes): observados 329 · capturados **288 (88%)** · sin cuotas 10 · perdidos por el cron 17 · respaldo DX 14
+- Ventana E (~24 h antes): observados 329 · capturados **289 (88%)** · sin cuotas 33 · perdidos por el cron 0
 - Minimo exigido: 80% en cada ventana usada.
 
 ## CLV por brazo (puntos; positivo = la linea se movio hacia nuestro lado)
 
 | Brazo | Umbral | n | CLV medio | IC 95% | t | p (1 cola) | ROI papel (informativo) |
 |---|---|---|---|---|---|---|---|
-| A (A@D) | 1 | 208 | +0.014 | [-0.132, +0.161] | 0.19 | 0.423 | -7.48% |
+| A (A@D) | 1 | 209 | +0.014 | [-0.132, +0.161] | 0.19 | 0.423 | -7.92% |
 | A (A@D) | 2 | 151 | +0.013 | [-0.170, +0.196] | 0.14 | 0.443 | -5.45% |
 | A (A@D) | 3 | 96 | -0.104 | [-0.298, +0.090] | -1.07 | 0.856 | -9.05% |
 | B (B@D) | 1 | 219 | -0.023 | [-0.167, +0.122] | -0.31 | 0.622 | -7.91% |
@@ -37,6 +37,6 @@ Decide SOLO el umbral 2 y el CLV; el ROI en papel no decide nada.
 
 ## Datos para el analisis de las 24 horas (exploratorio, no decide nada)
 
-- Puntos de trayectoria de linea: 33805 en 336 partidos · cambios de lesiones registrados: 2321
+- Puntos de trayectoria de linea: 33832 en 336 partidos · cambios de lesiones registrados: 2321
 
 _Esto es papel, no dinero. Ninguna cifra aqui autoriza apostar hasta cumplir FALSIFICATION.md._
