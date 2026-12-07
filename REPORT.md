@@ -1,11 +1,11 @@
 # Reporte NBA CLV Lab (protocolo v1.2)
 
-Partidos con snapshot + cierre + resultado: ventana D **290** · ventana E (24 h) **291**
+Partidos con snapshot + cierre + resultado: ventana D **291** · ventana E (24 h) **292**
 
 ## Cobertura de las ventanas (control de sesgo de seleccion)
 
-- Ventana D (1-2 h antes): observados 331 · capturados **290 (88%)** · sin cuotas 10 · perdidos por el cron 17 · respaldo DX 14
-- Ventana E (~24 h antes): observados 331 · capturados **291 (88%)** · sin cuotas 33 · perdidos por el cron 0
+- Ventana D (1-2 h antes): observados 332 · capturados **291 (88%)** · sin cuotas 10 · perdidos por el cron 17 · respaldo DX 14
+- Ventana E (~24 h antes): observados 332 · capturados **292 (88%)** · sin cuotas 33 · perdidos por el cron 0
 - Minimo exigido: 80% en cada ventana usada.
 
 ## CLV por brazo (puntos; positivo = la linea se movio hacia nuestro lado)
@@ -37,6 +37,6 @@ Decide SOLO el umbral 2 y el CLV; el ROI en papel no decide nada.
 
 ## Datos para el analisis de las 24 horas (exploratorio, no decide nada)
 
-- Puntos de trayectoria de linea: 34500 en 336 partidos · cambios de lesiones registrados: 2345
+- Puntos de trayectoria de linea: 34506 en 338 partidos · cambios de lesiones registrados: 2345
 
 _Esto es papel, no dinero. Ninguna cifra aqui autoriza apostar hasta cumplir FALSIFICATION.md._
