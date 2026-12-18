@@ -37,6 +37,6 @@ Decide SOLO el umbral 2 y el CLV; el ROI en papel no decide nada.
 
 ## Datos para el analisis de las 24 horas (exploratorio, no decide nada)
 
-- Puntos de trayectoria de linea: 42951 en 406 partidos · cambios de lesiones registrados: 2789
+- Puntos de trayectoria de linea: 43017 en 411 partidos · cambios de lesiones registrados: 2790
 
 _Esto es papel, no dinero. Ninguna cifra aqui autoriza apostar hasta cumplir FALSIFICATION.md._
