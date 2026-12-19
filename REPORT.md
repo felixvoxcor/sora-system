@@ -1,42 +1,42 @@
 # Reporte NBA CLV Lab (protocolo v1.2)
 
-Partidos con snapshot + cierre + resultado: ventana D **360** · ventana E (24 h) **355**
+Partidos con snapshot + cierre + resultado: ventana D **364** · ventana E (24 h) **359**
 
 ## Cobertura de las ventanas (control de sesgo de seleccion)
 
-- Ventana D (1-2 h antes): observados 401 · capturados **360 (90%)** · sin cuotas 10 · perdidos por el cron 17 · respaldo DX 14
-- Ventana E (~24 h antes): observados 401 · capturados **355 (89%)** · sin cuotas 39 · perdidos por el cron 0
+- Ventana D (1-2 h antes): observados 405 · capturados **364 (90%)** · sin cuotas 10 · perdidos por el cron 17 · respaldo DX 14
+- Ventana E (~24 h antes): observados 405 · capturados **359 (89%)** · sin cuotas 39 · perdidos por el cron 0
 - Minimo exigido: 80% en cada ventana usada.
 
 ## CLV por brazo (puntos; positivo = la linea se movio hacia nuestro lado)
 
 | Brazo | Umbral | n | CLV medio | IC 95% | t | p (1 cola) | ROI papel (informativo) |
 |---|---|---|---|---|---|---|---|
-| A (A@D) | 1 | 267 | -0.015 | [-0.157, +0.127] | -0.21 | 0.582 | -7.85% |
-| A (A@D) | 2 | 199 | +0.025 | [-0.147, +0.197] | 0.29 | 0.387 | -6.16% |
-| A (A@D) | 3 | 126 | -0.024 | [-0.234, +0.186] | -0.22 | 0.589 | -12.50% |
-| B (B@D) | 1 | 276 | +0.054 | [-0.085, +0.193] | 0.77 | 0.221 | -4.80% |
-| B (B@D) | 2 | 194 | +0.052 | [-0.105, +0.208] | 0.65 | 0.258 | -0.95% |
-| B (B@D) | 3 | 136 | +0.029 | [-0.155, +0.214] | 0.32 | 0.377 | +0.65% |
-| C (A@E) | 1 | 268 | +0.134 | [-0.089, +0.357] | 1.19 | 0.118 | -18.88% |
-| C (A@E) | 2 | 182 | +0.154 | [-0.107, +0.415] | 1.16 | 0.123 | -11.91% |
-| C (A@E) | 3 | 122 | +0.148 | [-0.165, +0.460] | 0.94 | 0.176 | -7.85% |
+| A (A@D) | 1 | 270 | -0.026 | [-0.168, +0.116] | -0.36 | 0.640 | -6.69% |
+| A (A@D) | 2 | 201 | +0.010 | [-0.163, +0.183] | 0.11 | 0.455 | -5.12% |
+| A (A@D) | 3 | 128 | -0.047 | [-0.258, +0.165] | -0.44 | 0.669 | -10.76% |
+| B (B@D) | 1 | 280 | +0.068 | [-0.071, +0.207] | 0.96 | 0.168 | -4.77% |
+| B (B@D) | 2 | 197 | +0.071 | [-0.086, +0.228] | 0.89 | 0.187 | -1.45% |
+| B (B@D) | 3 | 138 | +0.036 | [-0.146, +0.219] | 0.39 | 0.348 | +0.62% |
+| C (A@E) | 1 | 270 | +0.107 | [-0.117, +0.332] | 0.94 | 0.173 | -18.05% |
+| C (A@E) | 2 | 184 | +0.114 | [-0.150, +0.379] | 0.85 | 0.198 | -10.76% |
+| C (A@E) | 3 | 123 | +0.122 | [-0.192, +0.436] | 0.77 | 0.222 | -7.02% |
 
 Decide SOLO el umbral 2 y el CLV; el ROI en papel no decide nada.
 
 ## Veredicto pre-registrado (umbral primario = 2 pts, alfa por brazo = 0.0167)
 
-- Brazo A (A@D): **EN CURSO (199/500)** · SD observada 1.23 -> efecto minimo detectable con n=500: 0.16 pts
-- Brazo B (B@D): **EN CURSO (194/500)** · SD observada 1.10 -> efecto minimo detectable con n=500: 0.15 pts
-- Brazo C (A@E): **EN CURSO (182/500)** · SD observada 1.79 -> efecto minimo detectable con n=500: 0.24 pts
+- Brazo A (A@D): **EN CURSO (201/500)** · SD observada 1.24 -> efecto minimo detectable con n=500: 0.16 pts
+- Brazo B (B@D): **EN CURSO (197/500)** · SD observada 1.12 -> efecto minimo detectable con n=500: 0.15 pts
+- Brazo C (A@E): **EN CURSO (184/500)** · SD observada 1.82 -> efecto minimo detectable con n=500: 0.24 pts
 
 ## Prueba de liderazgo en la ventana D (exploratoria)
 
-- Movimiento snapshot->cierre ~ (modelo A - linea): pendiente 0.014, t = 0.75
-- Movimiento snapshot->cierre ~ ajuste de lesiones: pendiente -0.003, t = -0.18
+- Movimiento snapshot->cierre ~ (modelo A - linea): pendiente 0.011, t = 0.60
+- Movimiento snapshot->cierre ~ ajuste de lesiones: pendiente 0.003, t = 0.18
 
 ## Datos para el analisis de las 24 horas (exploratorio, no decide nada)
 
-- Puntos de trayectoria de linea: 44568 en 413 partidos · cambios de lesiones registrados: 2855
+- Puntos de trayectoria de linea: 44576 en 413 partidos · cambios de lesiones registrados: 2858
 
 _Esto es papel, no dinero. Ninguna cifra aqui autoriza apostar hasta cumplir FALSIFICATION.md._
