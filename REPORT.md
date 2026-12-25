@@ -1,24 +1,24 @@
 # Reporte NBA CLV Lab (protocolo v1.2)
 
-Partidos con snapshot + cierre + resultado: ventana D **413** · ventana E (24 h) **400**
+Partidos con snapshot + cierre + resultado: ventana D **414** · ventana E (24 h) **401**
 
 ## Cobertura de las ventanas (control de sesgo de seleccion)
 
-- Ventana D (1-2 h antes): observados 454 · capturados **413 (91%)** · sin cuotas 10 · perdidos por el cron 17 · respaldo DX 14
-- Ventana E (~24 h antes): observados 454 · capturados **400 (88%)** · sin cuotas 47 · perdidos por el cron 0
+- Ventana D (1-2 h antes): observados 455 · capturados **414 (91%)** · sin cuotas 10 · perdidos por el cron 17 · respaldo DX 14
+- Ventana E (~24 h antes): observados 455 · capturados **401 (88%)** · sin cuotas 47 · perdidos por el cron 0
 - Minimo exigido: 80% en cada ventana usada.
 
 ## CLV por brazo (puntos; positivo = la linea se movio hacia nuestro lado)
 
 | Brazo | Umbral | n | CLV medio | IC 95% | t | p (1 cola) | ROI papel (informativo) |
 |---|---|---|---|---|---|---|---|
-| A (A@D) | 1 | 309 | +0.006 | [-0.124, +0.137] | 0.10 | 0.461 | -6.70% |
+| A (A@D) | 1 | 310 | +0.006 | [-0.124, +0.136] | 0.10 | 0.461 | -6.39% |
 | A (A@D) | 2 | 228 | +0.031 | [-0.130, +0.191] | 0.38 | 0.353 | -4.60% |
 | A (A@D) | 3 | 143 | +0.000 | [-0.200, +0.200] | 0.00 | 0.500 | -9.45% |
-| B (B@D) | 1 | 322 | +0.084 | [-0.048, +0.215] | 1.26 | 0.105 | -5.94% |
+| B (B@D) | 1 | 323 | +0.084 | [-0.047, +0.215] | 1.26 | 0.105 | -5.64% |
 | B (B@D) | 2 | 226 | +0.058 | [-0.092, +0.207] | 0.76 | 0.224 | -3.97% |
 | B (B@D) | 3 | 159 | +0.019 | [-0.160, +0.197] | 0.21 | 0.417 | -0.69% |
-| C (A@E) | 1 | 303 | +0.089 | [-0.127, +0.306] | 0.81 | 0.209 | -15.05% |
+| C (A@E) | 1 | 304 | +0.089 | [-0.127, +0.305] | 0.81 | 0.209 | -14.71% |
 | C (A@E) | 2 | 205 | +0.122 | [-0.140, +0.384] | 0.92 | 0.180 | -6.99% |
 | C (A@E) | 3 | 136 | +0.147 | [-0.175, +0.469] | 0.90 | 0.184 | -4.80% |
 
@@ -37,6 +37,6 @@ Decide SOLO el umbral 2 y el CLV; el ROI en papel no decide nada.
 
 ## Datos para el analisis de las 24 horas (exploratorio, no decide nada)
 
-- Puntos de trayectoria de linea: 50379 en 458 partidos · cambios de lesiones registrados: 3217
+- Puntos de trayectoria de linea: 50388 en 458 partidos · cambios de lesiones registrados: 3219
 
 _Esto es papel, no dinero. Ninguna cifra aqui autoriza apostar hasta cumplir FALSIFICATION.md._
