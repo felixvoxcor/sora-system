@@ -1,11 +1,11 @@
 # Reporte NBA CLV Lab (protocolo v1.2)
 
-Partidos con snapshot + cierre + resultado: ventana D **419** · ventana E (24 h) **404**
+Partidos con snapshot + cierre + resultado: ventana D **420** · ventana E (24 h) **404**
 
 ## Cobertura de las ventanas (control de sesgo de seleccion)
 
-- Ventana D (1-2 h antes): observados 460 · capturados **419 (91%)** · sin cuotas 10 · perdidos por el cron 17 · respaldo DX 14
-- Ventana E (~24 h antes): observados 460 · capturados **404 (88%)** · sin cuotas 49 · perdidos por el cron 0
+- Ventana D (1-2 h antes): observados 461 · capturados **420 (91%)** · sin cuotas 10 · perdidos por el cron 17 · respaldo DX 14
+- Ventana E (~24 h antes): observados 461 · capturados **404 (88%)** · sin cuotas 50 · perdidos por el cron 0
 - Minimo exigido: 80% en cada ventana usada.
 
 ## CLV por brazo (puntos; positivo = la linea se movio hacia nuestro lado)
@@ -15,7 +15,7 @@ Partidos con snapshot + cierre + resultado: ventana D **419** · ventana E (24 h
 | A (A@D) | 1 | 313 | +0.010 | [-0.120, +0.139] | 0.15 | 0.442 | -6.69% |
 | A (A@D) | 2 | 231 | +0.035 | [-0.124, +0.194] | 0.43 | 0.334 | -5.04% |
 | A (A@D) | 3 | 144 | +0.007 | [-0.192, +0.206] | 0.07 | 0.473 | -10.08% |
-| B (B@D) | 1 | 325 | +0.089 | [-0.041, +0.220] | 1.35 | 0.090 | -5.65% |
+| B (B@D) | 1 | 326 | +0.089 | [-0.041, +0.219] | 1.35 | 0.090 | -5.37% |
 | B (B@D) | 2 | 228 | +0.066 | [-0.083, +0.214] | 0.87 | 0.192 | -3.99% |
 | B (B@D) | 3 | 161 | +0.031 | [-0.146, +0.208] | 0.35 | 0.365 | -0.76% |
 | C (A@E) | 1 | 307 | +0.094 | [-0.120, +0.309] | 0.87 | 0.193 | -14.94% |
@@ -37,6 +37,6 @@ Decide SOLO el umbral 2 y el CLV; el ROI en papel no decide nada.
 
 ## Datos para el analisis de las 24 horas (exploratorio, no decide nada)
 
-- Puntos de trayectoria de linea: 51307 en 467 partidos · cambios de lesiones registrados: 3276
+- Puntos de trayectoria de linea: 51320 en 467 partidos · cambios de lesiones registrados: 3278
 
 _Esto es papel, no dinero. Ninguna cifra aqui autoriza apostar hasta cumplir FALSIFICATION.md._
